@@ -19,7 +19,6 @@ setup(
     maintainer_email="anh.maxiking@hotmail.de",
     description="The arena_training package for DRL training pipeline",
     license="MIT",
-    tests_require=["pytest"],
     entry_points={
         "console_scripts": [],
     },
